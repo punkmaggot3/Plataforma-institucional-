@@ -1,0 +1,6 @@
+{
+  "name": "I.E.T. Gabriela Mistral — SIEE y Diagnóstico DBA",
+  "description": "Plataforma académica y banco de preguntas DBA para la Institución Educativa Técnica Gabriela Mistral (Decreto 1290 de 2009, SIEE).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
